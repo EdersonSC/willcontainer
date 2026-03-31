@@ -357,12 +357,34 @@ a { text-decoration: none; }
     box-shadow: 0 14px 36px rgba(11,31,59,0.12);
 }
 
-/* Card em destaque (centro) */
+/* Card em destaque (centro) - CORREÇÃO DE CONTRASTE */
 .card-featured {
     border-top-color: var(--metal);
-    background: var(--primary);
+    background: var(--primary); /* Azul Marinho */
     color: var(--white);
 }
+
+/* Garante que o título apareça no card escuro */
+.card-featured h3 { 
+    color: var(--metal) !important; 
+    font-weight: 800;
+}
+
+/* Garante que a descrição abaixo do título fique legível */
+.card-featured .card-top p { 
+    color: #d1d8e0 !important; 
+}
+
+/* Garante que os itens da lista fiquem brancos */
+.card-featured .card-list li { 
+    color: var(--white) !important; 
+}
+
+/* Ajuste do ícone/barra superior no card escuro */
+.card-featured .card-icon-bar {
+    background: var(--metal);
+}
+
 .card-featured h3 { color: var(--metal); }
 .card-featured p  { color: #b0bec5; }
 .card-featured .card-list li { color: var(--white); }
